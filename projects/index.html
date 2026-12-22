@@ -303,25 +303,99 @@
           </div>
         </div>
 
-        <h2 class="section-heading">Earlier robotics &amp; perception work</h2>
-<details class="project-archive">
-          <summary>Autonomous Mechatronics Robot · Apr 2019 – Jun 2019</summary>
-          <div class="project-media archive-media">
+        <div class="item" id="robot-manipulator-kinematics">
+          <div class="row">
+            <span class="where">Robot Manipulator Kinematics &amp; Simulation</span>
+            <span class="when">UC Santa Cruz · Robotics Research</span>
+          </div>
+          <div class="sub">Six-axis KUKA KR10 spray-painting robot · analytical kinematics, MATLAB simulation, and simulation-to-real testing</div>
+
+          <div class="project-media">
+            <div class="media-col">
+              <div class="media">
+                <video controls preload="metadata" playsinline poster="/assets/KR10_simulation_poster.jpg">
+                  <source src="/assets/videos/KR10_simulation.mp4" type="video/mp4">
+                  Your browser does not support the video tag.
+                </video>
+              </div>
+              <div class="demo-caption">Demo: KUKA KR10 serial-link manipulator simulation in MATLAB Robotics Toolbox</div>
+            </div>
+
+            <div class="content">
+              <ul>
+                <li><b>Kinematic modeling:</b> modeled the six-revolute-joint manipulator using Denavit–Hartenberg parameters and analyzed its reachable workspace.</li>
+                <li><b>Forward and inverse kinematics:</b> derived forward kinematics using homogeneous transformation matrices and solved inverse kinematics geometrically from the desired end-effector pose.</li>
+                <li><b>MATLAB simulation:</b> implemented a serial-link model in MATLAB Robotics Toolbox and developed an interactive GUI to test joint configurations and end-effector poses.</li>
+                <li><b>Simulation-to-real testing:</b> validated the kinematic solutions in MATLAB, then transferred the approach to a physical robot and completed real-robot testing.</li>
+              </ul>
+
+              <div class="tag-row">
+                <span class="tag">6-DOF Manipulator</span>
+                <span class="tag">D–H Parameters</span>
+                <span class="tag">Forward Kinematics</span>
+                <span class="tag">Inverse Kinematics</span>
+                <span class="tag">MATLAB</span>
+                <span class="tag">Simulation-to-Real</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="project-media afl-row">
+            <div class="media-col">
+              <div class="media" style="background:#f3f4f6;">
+                <a href="http://www.youtube.com/watch?v=39nRwBW4p34" target="_blank" rel="noopener noreferrer" style="display:block; width:100%; height:100%;">
+                  <img src="/assets/posters/kr10_physical_reference.jpg"
+                       alt="Physical spray-painting robot reference from the project presentation"
+                       loading="lazy" style="width:100%; height:100%; object-fit:contain; display:block;">
+                </a>
+              </div>
+              <div class="demo-caption">Physical spray-painting robot reference (click for source video)</div>
+            </div>
+
+            <div class="media-col">
+              <div class="media" style="background:#f3f4f6;">
+                <img src="/assets/posters/kr10_matlab_gui.png"
+                     alt="MATLAB KR10 graphical user interface from Figure 8 of the kinematic analysis report"
+                     loading="lazy" style="width:100%; height:100%; object-fit:contain; display:block;">
+              </div>
+              <div class="demo-caption">MATLAB interactive GUI for kinematics analysis, shown in the research report (Figure 8)</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="item" id="autonomous-mechatronics-robot">
+          <div class="row">
+            <span class="where">Autonomous Mechatronics Robot</span>
+            <span class="when">Apr 2019 · Jun 2019</span>
+          </div>
+          <div class="sub">UC Santa Cruz · embedded systems, sensing, actuation, and real-robot integration</div>
+
+          <div class="project-media">
             <div class="media-col">
               <div class="media">
                 <video controls preload="metadata" playsinline poster="/assets/Mechatronics_poster.jpg">
                   <source src="/assets/videos/Mechatronics.mp4" type="video/mp4">
+                  Your browser does not support the video tag.
                 </video>
               </div>
+              <div class="demo-caption">Demo: autonomous mechatronics robot with embedded sensing and control</div>
             </div>
+
             <div class="content">
               <ul>
-                <li>Built a real autonomous robot with Uno32, DC motors, servos, optical/IR sensing, custom signal-conditioning circuits, and an event-driven hierarchical state machine in Embedded C.</li>
-                <li>Integrated synchronous sensor sampling, H-bridge/PWM motor control, obstacle handling, and end-to-end hardware/software testing.</li>
+                <li><b>Embedded robot development:</b> built a real autonomous robot with Uno32, DC motors, servos, optical/IR sensing, custom signal-conditioning circuits, and an event-driven hierarchical state machine in Embedded C.</li>
+                <li><b>System integration and testing:</b> integrated synchronous sensor sampling, H-bridge/PWM motor control, obstacle handling, and end-to-end hardware/software testing.</li>
               </ul>
+              <div class="tag-row">
+                <span class="tag">Embedded C</span>
+                <span class="tag">Uno32</span>
+                <span class="tag">State Machine</span>
+                <span class="tag">Sensor Integration</span>
+                <span class="tag">Motor Control</span>
+              </div>
             </div>
           </div>
-        </details>
+        </div>
       </section>
     </div>
   </main>
