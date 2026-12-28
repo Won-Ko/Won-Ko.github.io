@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <meta name="description" content="Won Ko — Localization and SLAM engineer working on LiDAR-visual-inertial localization, state estimation, calibrated LiDAR intensity, and real-robot autonomy." />
-  <title>Won Ko · Localization & SLAM</title>
+  <meta name="description" content="Won Ko — Robotics engineer and researcher focused on autonomous navigation, motion planning and control, sensor fusion, SLAM, and real-robot validation." />
+  <title>Won Ko · Autonomous Robotics</title>
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -31,12 +31,12 @@
       <aside class="card sidebar">
         <img class="avatar" src="/assets/profile.jpg" alt="Profile photo">
         <div class="name">Won Ko</div>
-        <div class="title">Localization &amp; SLAM • Sensor Fusion • State Estimation • Autonomous Robotics</div>
+        <div class="title">Autonomous Robotics • Navigation &amp; Control • SLAM • Sensor Fusion</div>
 
         <ul class="meta">
           <li><i class="fa-solid fa-location-dot"></i><span>Seoul, South Korea</span></li>
           <li><i class="fa-solid fa-building-columns"></i>
-            <span><span>Senior Researcher</span><br><span>Mobyus Future Tech R&amp;D Lab</span></span>
+            <span><span>Former Senior Researcher</span><br><span>Mobyus Future Tech R&amp;D Lab</span></span>
           </li>
           <li><i class="fa-solid fa-graduation-cap"></i>
             <span><span>M.S. / B.S. Computer Engineering</span><br><span>UC Santa Cruz</span></span>
@@ -47,39 +47,45 @@
       </aside>
 
       <section class="card main">
-        <div class="hero-kicker">Localization · State Estimation · Multi-Sensor Robotics</div>
+        <div class="hero-kicker">Autonomous Robotics · Navigation &amp; Control · Sensor Fusion</div>
         <h1>About</h1>
 
         <p class="lead hero-lead">
-          I’m a <b>Senior Researcher in autonomous robotics</b> focused on LiDAR–visual–inertial localization,
-          state estimation, and robust multi-sensor localization. My recent work combines LIO-SAM / SC-LIO-SAM,
-          GTSAM/iSAM2, calibrated LiDAR intensity, and visual/depth support for localization on real AMR and autonomous-forklift platforms.
+          I’m a <b>robotics engineer and researcher</b> focused on developing autonomous robotic systems.
+          My experience includes global and local path planning, motion control, trajectory tracking, sensor fusion, and SLAM,
+          with supporting work in perception and hardware integration. My work at Mobyus involved developing and validating
+          autonomous robotics software on real AMR and autonomous-forklift platforms.
         </p>
 
         <div class="cta-row">
-          <a class="button primary" href="/projects/">View Localization Projects</a>
+          <a class="button primary" href="/projects/">View Robotics Projects</a>
           <a class="button" href="/assets/cv.pdf?v=22" download>Download 2-page CV</a>
         </div>
 
         <div class="metric-grid">
+          <div class="metric-card">
+            <div class="metric-value">ROS 2 · Real Robots</div>
+            <div class="metric-label">AMR and autonomous-forklift deployment &amp; validation</div>
+          </div>
           <div class="metric-card">
             <div class="metric-value">≤30 mm</div>
             <div class="metric-label">controlled forklift localization testbed position error</div>
           </div>
           <div class="metric-card">
             <div class="metric-value">LiDAR + Vision + IMU</div>
-            <div class="metric-label">multi-sensor localization and integration focus</div>
-          </div>
-          <div class="metric-card">
-            <div class="metric-value">ROS 2 · Real Robots</div>
-            <div class="metric-label">AMR and autonomous-forklift deployment &amp; validation</div>
+            <div class="metric-label">multi-sensor fusion, localization, and integration</div>
           </div>
         </div>
 
         <hr class="section-divider">
 
-        <h2>Selected current work</h2>
+        <h2>Selected robotics work</h2>
         <div class="focus-grid">
+          <a class="focus-card" href="/projects/#forklift-localization">
+            <div class="focus-icon"><i class="fa-solid fa-robot"></i></div>
+            <h3>Autonomous Forklift System Development</h3>
+            <p>Navigation R&amp;D spanning global and local planning, Frenet-frame obstacle avoidance, motion control, sensor fusion, and real-robot integration and validation.</p>
+          </a>
           <a class="focus-card" href="/projects/#intensity-localization">
             <div class="focus-icon"><i class="fa-solid fa-wave-square"></i></div>
             <h3>Intensity-Assisted Localization</h3>
@@ -90,17 +96,13 @@
             <h3>Visual-Aided LIO</h3>
             <p>Synchronized RGB-D / depth-supported visual feature projection and keyframe persistence while keeping the LiDAR–inertial pose backbone authoritative.</p>
           </a>
-          <a class="focus-card" href="/projects/#forklift-localization">
-            <div class="focus-icon"><i class="fa-solid fa-robot"></i></div>
-            <h3>Real-Robot Localization</h3>
-            <p>ESKF-based LiDAR–IMU localization, calibration, navigation integration, and quantitative validation on autonomous forklifts.</p>
-          </a>
         </div>
 
         <hr class="section-divider">
 
         <h2>Technical focus</h2>
         <ul class="compact-list">
+          <li><b>Navigation / motion planning &amp; control:</b> global and local path planning, Frenet-frame optimal trajectory planning, obstacle avoidance, motion control, and trajectory tracking.</li>
           <li><b>Localization / SLAM:</b> LIO-SAM, SC-LIO-SAM, LVI-SAM evaluation / LIO–VIO integration, relocalization, GICP, Scan Context.</li>
           <li><b>State estimation / optimization:</b> GTSAM/iSAM2, IMU preintegration, ESKF/EKF/Kalman filtering, nonlinear least-squares, LOAM-style scan-to-map optimization and degeneracy handling.</li>
           <li><b>Visual / intensity support:</b> RGB-D visual feature integration, depth-supported 3D features, Intensity Scan Context, and calibrated LiDAR-intensity priormaps.</li>
@@ -111,10 +113,10 @@
 
         <h2>Research interests</h2>
         <ul class="compact-list">
+          <li><b>Navigation under uncertainty:</b> stochastic estimation and control for reliable autonomous systems on real hardware.</li>
           <li><b>Robust localization:</b> global localization and relocalization in repetitive or geometrically ambiguous environments.</li>
           <li><b>Multi-sensor state estimation:</b> combining geometric, visual, inertial, and calibrated-intensity cues with explicit failure handling.</li>
           <li><b>Calibration &amp; observability:</b> spatial/temporal sensor alignment and quantitative validation of calibration quality.</li>
-          <li><b>Navigation under uncertainty:</b> stochastic estimation and control for reliable autonomous systems on real hardware.</li>
         </ul>
       </section>
     </div>
